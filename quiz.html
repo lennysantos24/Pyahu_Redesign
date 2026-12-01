@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+</head>
+<body>
+    <main>
+        <header>
+            <img src="/assets/logo.png"
+                alt="Logo do site. Escrito Pyahu, em fortes grossas e arredondadas. P em verde, y em amarelo, a em vermelho, h em amarelo e u em verde">
+            <nav>
+                <ul>
+                    <li>
+                        <a href="">Home</a>
+                    </li>
+                    <li>
+                        <a href="">Login/Cadastro</a>
+                    </li>
+                    <li>
+                        <a href="">Sobre</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+        <h1>Matéria</h1>
+        <div>
+            <p>Tipo Jogo</p>
+            <p>Fase</p>
+        </div>
+
+        <section>
+            <p>Vamos aprender a somar?</p>
+            <h2>Quanto é 2 + 2?</h2>
+            <p>Se você tem 2 maças em uma mão e 2 maçãs em outra mão, quantas você possui ao todo?</p>
+
+            <fieldset>
+                <label class="option-card">
+                    <input type="radio" name="resposta" value="4">
+                    <span class="option-letter">A</span>
+                    <span class="option-value">4</span>
+                  </label>
+                
+                  <label class="option-card selected">
+                    <input type="radio" name="resposta" value="5" checked>
+                    <span class="option-letter">B</span>
+                    <span class="option-value">5</span>
+                  </label>
+                
+                  <label class="option-card">
+                    <input type="radio" name="resposta" value="6">
+                    <span class="option-letter">C</span>
+                    <span class="option-value">6</span>
+                  </label>
+                
+                  <label class="option-card">
+                    <input type="radio" name="resposta" value="7">
+                    <span class="option-letter">D</span>
+                    <span class="option-value">7</span>
+                  </label>
+            </fieldset>
+
+            <button onClick="">Confirmar Resposta</button>
+        </section>
+
+        <footer>
+            <h2>Pyahu</h2>
+            <div>
+                <div>
+                    <p>Aprender é descobrir um mundo novo!</p>
+                    <img src="" alt="">
+                </div>
+                <div>
+                    <ul>
+                        <li>
+                            <a href="">Inicio</a>
+                        </li>
+                        <li>
+                            <a href="">Cadastro/Login</a>
+                        </li>
+                        <li>
+                            <a href="">Sobre</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <p>&copy; 2026, Pyahu - Educação, acolhimento e novas descobertas</p>
+        </footer>
+    </main>
+
+    <dialog class="modal-feedback" aria-labelledby="titulo-feedback">
+        <div>
+            <p>RESPOSTA CORRETA</p>
+            <h3>Muito bem!</h3>
+
+            <div>
+                <h3>2 + 3 = 5</h3>
+            </div>
+
+            <p>Se você tiver 2 maças em uma mão e outras 2 em outra, você terá 4 maçãs no total. Você acabou de fazer uma adição!</p>
+
+            <div>
+                <p>+10 pontos</p>
+            </div>
+
+            <button onClick="">Concluir</button>
+        </div>
+    </dialog>
+</body>
+</html>
