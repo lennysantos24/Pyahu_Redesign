@@ -31,6 +31,7 @@ h2 {
 }
 
 /*Pagina de Login*/
+
 .pyahu-title {
     color: var(--iconesLaranjas);
     letter-spacing: 0.05em;
@@ -83,7 +84,7 @@ h2 {
 /*Tela matérias*/
 
 .pyahu-subtitle {
-    color: #16425B;
+    color: fon;
     font-weight: 500;
 }
 
