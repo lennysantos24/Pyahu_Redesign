@@ -52,16 +52,16 @@
                 <div class="card card-pyahu border-0 shadow-sm p-4 h-100">
                     <h2 class="h3 fw-bold text-center pyahu-card-title mb-4">Login</h2>
 
-                    <form action="salvar.php" method="post" class="d-flex flex-column justify-content-between h-100">
+                    <form action="salvar.php" method="post" class=" flex-column h-100">
                         <fieldset class="border-0 p-0 m-0">
                             <div class="mb-4">
-                                <label for="email-login" class="form-label fw-medium">Email:</label>
+                                <label for="email-login" class="form-label d-flex">Email:</label>
                                 <input type="email" class="form-control form-control-pyahu" id="email-login"
                                     name="txt_email" required placeholder="nome@email.com">
                             </div>
 
                             <div class="mb-4">
-                                <label for="senha-login" class="form-label fw-medium">Senha:</label>
+                                <label for="senha-login" class="form-label fw-medium d-flex">Senha:</label>
                                 <input type="password" class="form-control form-control-pyahu" id="senha-login"
                                     name="txt_senha" minlength="8" placeholder="No mínimo 8 caracteres" required>
                             </div>
@@ -80,31 +80,30 @@
 
             <div class="col-12 col-md-6 col-lg-5">
                 <div class="card card-pyahu border-0 shadow-sm p-4 h-100">
-                    <h2 class="h3 fw-bold text-center pyahu-card-title mb-3">Cadastro</h2>
-                    <p class="text-muted text-center small mb-4">Insira os dados pré-cadastrados</p>
+                    <h2 class="h3 fw-bold text-center pyahu-card-title mb-4">Cadastro</h2>
 
                     <form action="salvar.php" method="post" class="d-flex flex-column justify-content-between h-100">
                         <fieldset class="border-0 p-0 m-0">
                             <div class="mb-3">
-                                <label for="nome" class="form-label fw-medium">Nome Completo:</label>
+                                <label for="nome" class="form-label fw-medium d-flex">Nome Completo:</label>
                                 <input type="text" class="form-control form-control-pyahu" id="nome" name="txt_nome"
                                     maxlength="200" minlength="10" required placeholder="Digite seu nome">
                             </div>
 
                             <div class="mb-3">
-                                <label for="dt_nascimento" class="form-label fw-medium">Data de Nascimento:</label>
+                                <label for="dt_nascimento" class="form-label fw-medium d-flex">Data de Nascimento:</label>
                                 <input type="date" class="form-control form-control-pyahu" id="dt_nascimento"
                                     name="trip-start" value="2018-07-22" min="1940-01-01" max="2026-11-30" required>
                             </div>
 
                             <div class="mb-3">
-                                <label for="email-cadastro" class="form-label fw-medium">Email:</label>
+                                <label for="email-cadastro" class="form-label fw-medium d-flex">Email:</label>
                                 <input type="email" class="form-control form-control-pyahu" id="email-cadastro"
                                     name="txt_email" required placeholder="nome@email.com">
                             </div>
 
                             <div class="mb-4">
-                                <label for="senha-cadastro" class="form-label fw-medium">Senha:</label>
+                                <label for="senha-cadastro" class="form-label fw-medium d-flex">Senha:</label>
                                 <input type="password" class="form-control form-control-pyahu" id="senha-cadastro"
                                     name="txt_name" minlength="8" placeholder="No mínimo 8 caracteres" required>
                             </div>
