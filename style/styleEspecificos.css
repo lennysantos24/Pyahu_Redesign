@@ -1,0 +1,30 @@
+:root {
+    --subtitulos: #302018;
+    --titulos: #074c94;
+  
+    --iconesAmarelos: #fdcf6a;
+    --iconesLaranjas: #f98367;
+    --iconesVerdes: #2d8f54;
+  
+    --cards: #f4ece0;
+    --vermelho: #a82e1e;
+  
+    --fundo: #fcf8f2;
+  }
+
+
+#index h1, h2{
+    color: var(--iconesVerdes)
+}
+
+#index main p {
+    color: var(--iconesLaranjas)
+}
+
+#index #main-section{
+    font-size: 1.5em;
+}
+
+#index h2{
+    font-size: 1.6em;
+}
