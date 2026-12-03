@@ -1,0 +1,63 @@
+:root {
+  --subtitulos: #302018;
+  --titulos: #074c94;
+
+  --iconesAmarelos: #fdcf6a;
+  --iconesLaranjas: #f98367;
+  --iconesVerdes: #2d8f54;
+
+  --cards: #f4ece0;
+  --vermelho: #a82e1e;
+
+  --fundo: #fcf8f2;
+}
+
+body{
+  background-color: var(--fundo);
+}
+
+/*Footer*/
+.pyahu-footer {
+  background-color: var(--subtitulos);
+  color: #FFFFFF;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  border-top: 1px solid #2A2A2A;
+}
+
+.footer-title {
+  font-weight: 700;
+  color: #FFFFFF;
+}
+
+.footer-slogan {
+  color: #B3B3B3;
+  font-size: 1rem;
+}
+
+.footer-logo {
+  max-width: 140px;
+  height: auto;
+}
+
+.footer-links a {
+  color: #E0E0E0;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease-in-out;
+}
+
+.footer-links a:hover {
+  color: var(--iconesAmarelos);
+}
+
+.footer-copy {
+  font-size: 0.875rem;
+  color: #888888;
+  border-top: 1px solid var(--iconesLaranjas);
+}
+
+@media (max-width: 768px) {
+  .pyahu-footer .w-50 {
+    width: 90% !important;
+  }
+}

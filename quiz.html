@@ -5,28 +5,43 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Quiz</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="/style/styleGeral.css">
 </head>
 
-<body>
+<body class="d-flex flex-column min-vh-100">
     <main>
-        <header>
-            <img src="/assets/logo.png"
-                alt="Logo do site. Escrito Pyahu, em fortes grossas e arredondadas. P em verde, y em amarelo, a em vermelho, h em amarelo e u em verde">
-            <nav>
-                <ul>
-                    <li>
-                        <a href="/index.html">Home</a>
-                    </li>
-                    <li>
-                        <a href="/materias.html">Matérias</a>
-                    </li>
-                    <li>
-                        <a href="/sobre.html">Sobre</a>
-                    </li>
-                    <li>
-                        <a href="/perfil.html">Perfil</a>
-                    </li>
-                </ul>
+        <header class="container-fluid px-4">
+            <nav class="navbar navbar-expand-md container">
+
+                <a class="navbar-brand" href="/index.html">
+                    <img src="/assets/logo.png" alt="Logo Pyahu" width="150" class="img-fluid">
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                    aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+                    <ul class="navbar-nav ms-auto text-center gap-md-3">
+
+                        <li class="nav-item">
+                            <a class="nav-link active" href="/index.html">Início</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/materias.html">Matérias</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/sobre.html">Sobre</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/perfil.html">Perfil</a>
+                        </li>
+                    </ul>
+                </div>
             </nav>
         </header>
 
@@ -70,31 +85,39 @@
             <button onClick="">Confirmar Resposta</button>
         </section>
 
-        <footer>
-            <h2>Pyahu</h2>
-            <div>
-                <div>
-                    <p>Aprender é descobrir um mundo novo!</p>
-                    <img src="" alt="">
+        <footer class="pyahu-footer py-5 px-4">
+            <div class="container">
+                <h2 class="footer-title mb-4">Pyahu</h2>
+
+                <div class="row align-items-center gy-4 mb-4">
+                    <div class="col-6 col-md-6">
+                        <p class="footer-slogan mb-3">Aprender é descobrir um mundo novo!</p>
+                        <img src="caminho-da-sua-imagem.png" alt="Logo Pyahu" class="img-fluid footer-logo">
+                    </div>
+
+                    <div class="col-6 col-md-6">
+                        <ul class="list-unstyled footer-links mb-0">
+
+                            <li class="nav-item">
+                                <a class="nav-link active" href="/index.html">Início</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="/materias.html">Matérias</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="/sobre.html">Sobre</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="/perfil.html">Perfil</a>
+                            </li>
+                        </ul>
+                    </div>
                 </div>
-                <div>
-                    <ul>
-                        <li>
-                            <a href="/index.html">Home</a>
-                        </li>
-                        <li>
-                            <a href="/materias.html">Matérias</a>
-                        </li>
-                        <li>
-                            <a href="/sobre.html">Sobre</a>
-                        </li>
-                        <li>
-                            <a href="/perfil.html">Perfil</a>
-                        </li>
-                    </ul>
-                </div>
+
+                <p class="mx-auto w-90 text-center footer-copy pt-4 mt-4 mb-0">
+                    © 2026, Pyahu - Educação, acolhimento e novas descobertas
+                </p>
             </div>
-            <p>&copy; 2026, Pyahu - Educação, acolhimento e novas descobertas</p>
         </footer>
     </main>
 
@@ -117,6 +140,9 @@
             <button onClick="">Concluir</button>
         </div>
     </dialog>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
 </body>
 
 </html>
