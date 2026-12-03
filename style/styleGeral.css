@@ -34,6 +34,7 @@ h1,
 h2,
 h3 {
   font-family: 'titulos', sans-serif;
+  font-weight: 400;
 }
 
 h1 {
@@ -56,7 +57,7 @@ body {
 }
 
 button {
-  width: 30em;
+  width: 50%;
   padding: 0.5em;
   border-radius: 60px;
   background-color: var(--iconesLaranjas);

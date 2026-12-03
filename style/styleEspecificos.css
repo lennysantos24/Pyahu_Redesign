@@ -1,19 +1,20 @@
 :root {
     --subtitulos: #302018;
     --titulos: #074c94;
-  
+
     --iconesAmarelos: #fdcf6a;
     --iconesLaranjas: #f98367;
     --iconesVerdes: #2d8f54;
-  
+
     --cards: #f4ece0;
     --vermelho: #a82e1e;
-  
+
     --fundo: #fcf8f2;
-  }
+}
 
 
-#index h1, h2{
+#index h1,
+h2 {
     color: var(--iconesVerdes)
 }
 
@@ -21,10 +22,60 @@
     color: var(--iconesLaranjas)
 }
 
-#index #main-section{
+#index #main-section {
     font-size: 1.5em;
 }
 
-#index h2{
+#index h2 {
     font-size: 1.6em;
+}
+
+/*Pagina de Login*/
+.pyahu-title {
+    color: var(--iconesLaranjas);
+    letter-spacing: 0.05em;
+}
+
+.card-pyahu {
+    background-color: #FFFFFF;
+    border-radius: 20px;
+}
+
+.pyahu-card-title {
+    color: var(--titulos);
+}
+
+.form-control-pyahu {
+    border: 1px solid #E0E0E0;
+    border-radius: 12px;
+    padding: 0.65rem 1rem;
+}
+
+.form-control-pyahu:focus {
+    border-color: var(--iconesLaranjas);
+    box-shadow: 0 0 0 0.25rem rgba(226, 104, 71, 0.25);
+}
+
+.btn-pyahu-primary {
+    background-color: var(--iconesLaranjas);
+    border-color: var(--iconesLaranjas);
+    color: #FFFFFF;
+    border-radius: 50px;
+    padding: 0.75rem 1.5rem;
+    transition: all 0.2s ease-in-out;
+}
+
+.btn-pyahu-primary:hover {
+    background-color: var(--iconesLaranjas);
+    border-color: var(--iconesLaranjas);
+    color: #FFFFFF;
+}
+
+.pyahu-toggle-link {
+    color: var(--titulos);
+    font-size: 1em;
+}
+
+.pyahu-toggle-link:hover {
+    color: var(--titulos);
 }
