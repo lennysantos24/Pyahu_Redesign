@@ -84,7 +84,6 @@ h2 {
 /*Tela matérias*/
 
 .pyahu-subtitle {
-    color: fon;
     font-weight: 500;
 }
 
@@ -116,4 +115,42 @@ h2 {
     width: 100%;
     height: 100%;
     object-fit: contain;
+}
+
+
+/*Perfil*/
+.pyahu-perfil-container {
+    max-width: 720px;
+}
+
+.pyahu-eyebrow {
+    letter-spacing: 0.08em;
+    color: var(--iconesVerdes);
+}
+
+.pyahu-soft-card {
+    background-color: var(--cards);
+}
+
+.pyahu-avatar {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+}
+
+.btn-pyahu {
+
+    border-color: var(--iconesLaranjas);
+    color: var(--iconesLaranjas);
+}
+
+.btn-pyahu:hover,
+.btn-pyahu:focus {
+    color: var(--vermelho);
+}
+
+.badge-pyahu {
+    background-color: var(--cards);
+    color: var(--titulos);
+    font-size: 1em;
 }
