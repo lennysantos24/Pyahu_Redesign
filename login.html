@@ -45,14 +45,13 @@
     </header>
 
     <main class="flex-grow-1 container py-3 px-4">
-        <h1 class="text-center fw-bold pyahu-title mb-4 ">Se junte a nós nessa aventura...</h1>
+        <h1 class="text-center pyahu-title mb-4 px-3">Se junte a nós nessa aventura...</h1>
 
         <section class="row justify-content-center g-4 my-3">
 
-
             <div class="col-12 col-md-6 col-lg-5">
                 <div class="card card-pyahu border-0 shadow-sm p-4 h-100">
-                    <h2 class="h3 fw-bold text-center pyahu-card-title mb-4">Login</h2>
+                    <h2 class="h3 text-center pyahu-card-title mb-4">Login</h2>
 
                     <form id="form-login" class="d-flex flex-column h-100">
                         <fieldset class="border-0 p-0 m-0">
@@ -61,16 +60,17 @@
                                 <input type="email" class="form-control form-control-pyahu" id="email-login"
                                     name="txt_email_login" required placeholder="nome@email.com">
                             </div>
-                    
+
                             <div class="mb-4">
                                 <label for="senha-login" class="form-label fw-medium d-flex">Senha:</label>
                                 <input type="password" class="form-control form-control-pyahu" id="senha-login"
                                     name="txt_senha_login" minlength="8" placeholder="No mínimo 8 caracteres" required>
                             </div>
                         </fieldset>
-                    
+
                         <div class="d-grid gap-4 mt-3">
-                            <button type="submit" class="btn btn-pyahu-primary btn-lg fw-bold mx-auto" onclick="window.location.href='materias.html'">Entrar</button>
+                            <button type="submit" class="btn btn-pyahu-primary btn-lg mx-auto"
+                                onclick="window.location.href='materias.html'">Entrar</button>
                         </div>
                     </form>
                 </div>
@@ -78,7 +78,7 @@
 
             <div class="col-12 col-md-6 col-lg-5">
                 <div class="card card-pyahu border-0 shadow-sm p-4 h-100">
-                    <h2 class="h3 fw-bold text-center pyahu-card-title mb-4">Cadastro</h2>
+                    <h2 class="h3text-center pyahu-card-title mb-4">Cadastro</h2>
 
                     <form id="form-cadastro" class="d-flex flex-column justify-content-between h-100">
                         <fieldset class="border-0 p-0 m-0">
@@ -87,29 +87,31 @@
                                 <input type="text" class="form-control form-control-pyahu" id="nome" name="txt_nome"
                                     maxlength="200" minlength="10" required placeholder="Digite seu nome">
                             </div>
-                    
+
                             <div class="mb-3">
                                 <label for="dt_nascimento" class="form-label fw-medium d-flex">Data de
                                     Nascimento:</label>
                                 <input type="date" class="form-control form-control-pyahu" id="dt_nascimento"
                                     name="dt_nascimento" value="2018-07-22" min="1940-01-01" max="2026-11-30" required>
                             </div>
-                    
+
                             <div class="mb-3">
                                 <label for="email-cadastro" class="form-label fw-medium d-flex">Email:</label>
                                 <input type="email" class="form-control form-control-pyahu" id="email-cadastro"
                                     name="txt_email_cadastro" required placeholder="nome@email.com">
                             </div>
-                    
+
                             <div class="mb-4">
                                 <label for="senha-cadastro" class="form-label fw-medium d-flex">Senha:</label>
                                 <input type="password" class="form-control form-control-pyahu" id="senha-cadastro"
-                                    name="txt_senha_cadastro" minlength="8" placeholder="No mínimo 8 caracteres" required>
+                                    name="txt_senha_cadastro" minlength="8" placeholder="No mínimo 8 caracteres"
+                                    required>
                             </div>
                         </fieldset>
-                    
+
                         <div class="d-grid gap-3 mt-3">
-                            <button type="submit" class="mx-auto btn btn-pyahu-primary btn-lg fw-bold" onclick="window.location.href='materias.html'">Cadastrar</button>
+                            <button type="submit" class="mx-auto btn btn-pyahu-primary btn-lg"
+                                onclick="window.location.href='materias.html'">Cadastrar</button>
                         </div>
                     </form>
                 </div>
@@ -149,6 +151,7 @@
     </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="/scripts/script.js"></script></body>
+    <script src="/scripts/script.js"></script>
+</body>
 
 </html>

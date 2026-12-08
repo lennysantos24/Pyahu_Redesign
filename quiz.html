@@ -47,7 +47,7 @@
 
     <main class="container py-3 py-md-5 flex-grow-1 px-4">
         <div class="d-flex flex-column align-items-center gap-2 mb-4">
-            <h1 class="pyahu-title fw-bold display-5 mb-1">Matemática</h1>
+            <h1 class="pyahu-title display-5 mb-1">Matemática</h1>
             <div class="d-flex flex-wrap justify-content-center gap-2">
                 <p class="lead pyahu-subtitle">Quiz •</p>
                 <p class="lead pyahu-subtitle">Fase 1</p>
@@ -55,9 +55,9 @@
         </div>
 
         <section class="card card-pyahu jogo-card mx-auto p-4 p-md-5 shadow-sm">
-            <p class="jogo-intro mb-1">Vamos aprender a somar?</p>
-            <h2 class="jogo-pergunta mb-2">Quanto é 2 + 2?</h2>
-            <p class="jogo-enunciado mb-4">
+            <p class="jogo-intro mb-3 h5">Vamos aprender a somar?</p>
+            <h2 class="jogo-pergunta mb-3 h2">Quanto é 2 + 2?</h2>
+            <p class="jogo-enunciado mb-5">
                 Se você tem 2 maçãs em uma mão e 2 maçãs em outra mão, quantas você possui ao todo?
             </p>
 
@@ -97,9 +97,9 @@
                 </div>
             </fieldset>
 
-            <div class="d-flex justify-content-center">
-                <button type="button" class="btn-pyahu-confirmar" onclick="verificarResposta()">
-                    Confirmar Resposta
+            <div>
+                <button type="button" class="col-5 mx-auto btn btn-pyahu-primary btn-lg mb-4 mt-3" onclick="verificarResposta()">
+                    Confirmar
                 </button>
             </div>
         </section>
@@ -108,7 +108,7 @@
     <!-- RESPOSTA CORRETA -->
     <dialog id="modalCorreta" class="pyahu-dialog pyahu-dialog-correta p-0 border-0">
         <div class="pyahu-dialog-content p-4 p-sm-5 text-center">
-            <span class="dialog-tag dialog-tag-correta d-inline-block mb-2">RESPOSTA CORRETA</span>
+            <span class="dialog-tag dialog-tag-correta d-inline-block mb-4">RESPOSTA CORRETA</span>
             <h3 class="dialog-titulo mb-3">Muito bem!</h3>
 
             <div class="dialog-equacao dialog-equacao-correta mx-auto mb-3">
@@ -133,7 +133,7 @@
     <!-- RESPOSTA INCORRETA -->
     <dialog id="modalIncorreta" class="pyahu-dialog pyahu-dialog-incorreta p-0 border-0">
         <div class="pyahu-dialog-content p-4 p-sm-5 text-center">
-            <span class="dialog-tag dialog-tag-incorreta d-inline-block mb-2">RESPOSTA INCORRETA</span>
+            <span class="dialog-tag dialog-tag-incorreta d-inline-block mb-4">RESPOSTA INCORRETA</span>
             <h3 class="dialog-titulo mb-3">Quase lá!</h3>
 
             <div class="dialog-equacao dialog-equacao-incorreta mx-auto mb-3">
