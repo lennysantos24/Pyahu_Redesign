@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tipos de Jogos — Pyahu</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="/style/styleGeral.css">
+    <link rel="stylesheet" href="/style/styleEspecificos.css">
+
+        <link rel="icon" type="image/png" href="/assets/favicon.png">
+</head>
+
+<body class="d-flex flex-column min-vh-100 pyahu-bg" id="tipos-jogos">
+
+    <header class="container-fluid px-4">
+        <nav class="navbar navbar-expand-md container">
+            <a class="navbar-brand" href="/index.html">
+                <img src="/assets/logo.png" alt="Logo Pyahu" width="130" class="img-fluid">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto text-center gap-md-3">
+                    <li class="nav-item">
+                        <a class="nav-link" href="/index.html">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="/materias.html">Matérias</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/sobre.html">Sobre</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/perfil.html">Perfil</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="flex-grow-1 container py-3 px-4">
+        <div class="mx-auto pyahu-jogos-container">
+
+            <div class="text-center mb-5">
+                <h1 id="nome-materia" class="pyahu-title display-5 mb-1">Ciências</h1>
+                <p class="lead pyahu-subtitle ">Escolha um jogo</p>
+            </div>
+
+            <section class="row row-cols-2 g-3 g-sm-4 mb-5" aria-label="Tipos de jogos disponíveis">
+                <div class="col">
+                    <a href="/ciencias/fases_ciencias.html" class="text-decoration-none d-block h-100">
+                        <figure class="card card-materia border-0 shadow-sm p-3 h-100 text-center">
+                            <div class="jogo-img-wrapper ratio ratio-1x1 mb-3">
+                                <img src="/assets/quiz.avif" class="rounded-4"
+                                    alt="imagem representanco um quiz. O fundo é lilás e as caixas são brancas com textos em preto. Na parte superior há uma caixa escrita Quiz com um sinal de interrogação e abaixo quatro opções em diferentes caixas: a, b, c e d, todas em branco.">
+                            </div>
+                            <figcaption class="pyahu-card-title h5">Quiz</figcaption>
+                        </figure>
+                    </a>
+                </div>
+
+                <div class="col">
+                    <a href="/fases.html?jogo=memoria" class="text-decoration-none d-block h-100">
+                        <figure class="card card-materia border-0 shadow-sm p-3 h- text-center">
+                            <div class="jogo-img-wrapper ratio ratio-1x1 mb-3">
+                                <img src="/assets/jogomemoria.png" class="h-100"
+                                    alt="Há 4 caixas, posicionadas em 2 por 2. na linha superior há uma caixa azul com um triangulo amarelo, ao seu lado direito há uma caixa rosa com um triangulo verde. na linha abaixo há uma caixa verde com circulo vermelho e na sua direita uma caixa amarela com triangulo azul.">
+                            </div>
+                            <figcaption class="pyahu-card-title h5">Jogo da Memória</figcaption>
+                        </figure>
+                    </a>
+                </div>
+
+                <div class="col">
+                    <a href="/fases.html?jogo=quemsoueu" class="text-decoration-none d-block h-100">
+                        <figure class="card card-materia border-0 shadow-sm p-3 h-100 text-center">
+                            <div class="jogo-img-wrapper ratio ratio-1x1 mb-3">
+                                <img src="/assets/quemsoueu.png"
+                                    alt="Personagem simples com roupa azul, ao lado direito há um balão flutuante com uma lampada amarela e a esquerda um sinal de duvida em vermelho.">
+                            </div>
+                            <figcaption class="pyahu-card-title h5">Quem sou eu?</figcaption>
+                        </figure>
+                    </a>
+                </div>
+
+                <div class="col">
+                    <a href="/fases.html?jogo=forca" class="text-decoration-none d-block h-100">
+                        <figure class="card card-materia border-0 shadow-sm p-3 h-100 text-center">
+                            <div class="jogo-img-wrapper ratio ratio-1x1 mb-3">
+                                <img src="/assets/hangman.png"
+                                    alt="Ícone roxo do jogo da forca com estrutura de forca, boneco palito e a palavra HANGMAN em branco">
+                            </div>
+                            <figcaption class="pyahu-card-title h5">Advinhe a palavra</figcaption>
+                        </figure>
+                    </a>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="pyahu-footer py-4 px-4">
+        <div class="container">
+            <h2 class="footer-title mb-4">Pyahu</h2>
+
+            <div class="row align-items-center gy-4 mb-4">
+                <div class="col-6 col-md-6">
+                    <p class="footer-slogan mb-3">Aprender é descobrir um mundo novo!</p>
+                </div>
+
+                <div class="col-6 col-md-6">
+                    <ul class="list-unstyled footer-links mb-0">
+                        <li class="nav-item">
+                            <a class="nav-link" href="/index.html">Início</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="/materias.html">Matérias</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/sobre.html">Sobre</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/perfil.html">Perfil</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <p class="mx-auto w-90 text-center pt-4 mt-4 mb-0">
+                © 2026, Pyahu - Educação, acolhimento e novas descobertas
+            </p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
