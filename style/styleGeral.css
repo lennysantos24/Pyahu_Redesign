@@ -20,7 +20,6 @@
   src: url('../fonts/Cherry_Bomb_One/CherryBombOne-Regular.ttf') format('truetype');
   font-weight: normal;
   font-style: normal;
-  letter-spacing: 2,em;
 }
 
 @font-face {
@@ -60,7 +59,8 @@ button {
   border-radius: 60px;
   background-color: var(--iconesLaranjas);
   color: white;
-  font-style: 'titulos', sans-serif;
+  font-family: 'titulos', sans-serif;
+  font-style: normal;
   font-weight: 400;
   border: 0px;
 }
@@ -94,7 +94,6 @@ header{
 .footer-title {
   font-weight: 400;
   color: #FFFFFF;
-  letter-spacing: 5%;
   font-size: 2em;
 }
 
