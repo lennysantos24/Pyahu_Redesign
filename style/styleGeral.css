@@ -59,7 +59,6 @@ button {
   padding: 0.5em;
   border-radius: 60px;
   background-color: var(--iconesLaranjas);
-  font-size: 1em;
   color: white;
   font-style: 'titulos', sans-serif;
   font-weight: 400;
@@ -77,6 +76,10 @@ header{
 .navbar-toggler {
   width: auto;
   padding: 0.35rem 0.65rem;
+}
+
+.index .pyahu-title{
+  font-size: 2em;
 }
 
 /*Footer*/
@@ -117,13 +120,9 @@ header{
 }
 
 .footer-copy {
-  font-size: 0.875rem;
+  font-size: 0.8rem;
   color: #888888;
   border-top: 1px solid var(--iconesLaranjas);
-}
-
-.footer h2{
-  font-size: 3em;
 }
 
 @media (max-width: 768px) {
