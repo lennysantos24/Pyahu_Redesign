@@ -4,30 +4,163 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Quiz</title>
+    <title>Quiz - Pyahu</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
-
     <link rel="stylesheet" href="/style/styleGeral.css">
+    <link rel="stylesheet" href="/style/styleEspecificos.css">
 </head>
 
-<body class="d-flex flex-column min-vh-100">
-    <main>
-        <header class="container-fluid px-4">
-            <nav class="navbar navbar-expand-md container">
+<body class="d-flex flex-column min-vh-100" id="jogo-page">
+    <header class="container-fluid px-4 py-2">
+        <nav class="navbar navbar-expand-md container">
+            <a class="navbar-brand" href="/index.html">
+                <img src="/assets/logo.png" alt="Logo Pyahu" width="150" class="img-fluid">
+            </a>
 
-                <a class="navbar-brand" href="/index.html">
-                    <img src="/assets/logo.png" alt="Logo Pyahu" width="150" class="img-fluid">
-                </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
 
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
-                    aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu">
-                    <span class="navbar-toggler-icon"></span>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto text-center gap-md-3">
+                    <li class="nav-item">
+                        <a class="nav-link" href="/index.html">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="/materias.html">Matérias</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/sobre.html">Sobre</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/perfil.html">Perfil</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container py-4 py-md-5 flex-grow-1">
+        <!-- Cabeçalho da partida: Matéria, Tipo de Jogo e Fase -->
+        <div class="d-flex flex-column align-items-center gap-2 mb-4">
+            <h1 class="jogo-materia mb-1">Matemática</h1>
+            <div class="d-flex flex-wrap justify-content-center gap-2">
+                <span class="badge jogo-pill">Quiz</span>
+                <span class="badge jogo-pill">Fase 1</span>
+            </div>
+        </div>
+
+        <!-- Card principal da questão -->
+        <section class="card card-pyahu jogo-card mx-auto p-4 p-md-5 shadow-sm">
+            <p class="jogo-intro mb-1">Vamos aprender a somar?</p>
+            <h2 class="jogo-pergunta mb-2">Quanto é 2 + 2?</h2>
+            <p class="jogo-enunciado mb-4">
+                Se você tem 2 maçãs em uma mão e 2 maçãs em outra mão, quantas você possui ao todo?
+            </p>
+
+            <fieldset class="jogo-opcoes row g-3 text-start mb-4">
+                <legend class="visually-hidden">Escolha uma alternativa</legend>
+
+                <div class="col-12 col-sm-6">
+                    <label class="option-card d-flex align-items-center gap-3 p-3 w-100 h-100">
+                        <input type="radio" name="resposta" value="4" class="d-none">
+                        <span class="option-letter">A</span>
+                        <span class="option-value">4</span>
+                    </label>
+                </div>
+
+                <div class="col-12 col-sm-6">
+                    <label class="option-card selected d-flex align-items-center gap-3 p-3 w-100 h-100">
+                        <input type="radio" name="resposta" value="5" class="d-none" checked>
+                        <span class="option-letter">B</span>
+                        <span class="option-value">5</span>
+                    </label>
+                </div>
+
+                <div class="col-12 col-sm-6">
+                    <label class="option-card d-flex align-items-center gap-3 p-3 w-100 h-100">
+                        <input type="radio" name="resposta" value="6" class="d-none">
+                        <span class="option-letter">C</span>
+                        <span class="option-value">6</span>
+                    </label>
+                </div>
+
+                <div class="col-12 col-sm-6">
+                    <label class="option-card d-flex align-items-center gap-3 p-3 w-100 h-100">
+                        <input type="radio" name="resposta" value="7" class="d-none">
+                        <span class="option-letter">D</span>
+                        <span class="option-value">7</span>
+                    </label>
+                </div>
+            </fieldset>
+
+            <div class="d-flex justify-content-center">
+                <button type="button" class="btn-pyahu-confirmar" onclick="verificarResposta()">
+                    Confirmar Resposta
                 </button>
+            </div>
+        </section>
+    </main>
 
-                <div class="collapse navbar-collapse" id="menuPrincipal">
-                    <ul class="navbar-nav ms-auto text-center gap-md-3">
+    <!-- MODAL: RESPOSTA CORRETA -->
+    <dialog id="modalCorreta" class="pyahu-dialog pyahu-dialog-correta p-0 border-0">
+        <div class="pyahu-dialog-content p-4 p-sm-5 text-center">
+            <span class="dialog-tag dialog-tag-correta d-inline-block mb-2">RESPOSTA CORRETA</span>
+            <h3 class="dialog-titulo mb-3">Muito bem!</h3>
 
+            <div class="dialog-equacao dialog-equacao-correta mx-auto mb-3">
+                <span>2 + 2 = 4</span>
+            </div>
+
+            <p class="dialog-explicacao mb-4">
+                Se você tiver 2 maçãs em uma mão e outras 2 em outra, você terá 4 maçãs no total. Você acabou de fazer
+                uma adição!
+            </p>
+
+            <div class="dialog-pontos mb-4">
+                <span>+10 pontos</span>
+            </div>
+
+            <button type="button" class="btn-dialog btn-dialog-correta" onclick="window.location.href='fases.html'">
+                Concluir
+            </button>
+        </div>
+    </dialog>
+
+    <!-- MODAL: RESPOSTA INCORRETA -->
+    <dialog id="modalIncorreta" class="pyahu-dialog pyahu-dialog-incorreta p-0 border-0">
+        <div class="pyahu-dialog-content p-4 p-sm-5 text-center">
+            <span class="dialog-tag dialog-tag-incorreta d-inline-block mb-2">RESPOSTA INCORRETA</span>
+            <h3 class="dialog-titulo mb-3">Quase lá!</h3>
+
+            <div class="dialog-equacao dialog-equacao-incorreta mx-auto mb-3">
+                <span>2 + 2 = 4</span>
+            </div>
+
+            <p class="dialog-explicacao mb-4">
+                Juntando 2 maçãs de uma mão com 2 maçãs da outra mão, somamos 2 + 2 e chegamos a 4 maçãs. Tente de novo!
+            </p>
+
+            <button type="button" class="btn-dialog btn-dialog-incorreta" onclick="fecharModal('modalIncorreta')">
+                Tentar novamente
+            </button>
+        </div>
+    </dialog>
+
+    <footer class="pyahu-footer py-5 px-4 mt-auto">
+        <div class="container">
+            <h2 class="footer-title mb-4">Pyahu</h2>
+
+            <div class="row align-items-center gy-4 mb-4">
+                <div class="col-6 col-md-6">
+                    <p class="footer-slogan mb-3">Aprender é descobrir um mundo novo!</p>
+                    <img src="/assets/logo.png" alt="Logo Pyahu" class="img-fluid footer-logo">
+                </div>
+
+                <div class="col-6 col-md-6">
+                    <ul class="list-unstyled footer-links mb-0">
                         <li class="nav-item">
                             <a class="nav-link active" href="/index.html">Início</a>
                         </li>
@@ -42,107 +175,16 @@
                         </li>
                     </ul>
                 </div>
-            </nav>
-        </header>
-
-        <h1>Matéria</h1>
-        <div>
-            <p>Tipo Jogo</p>
-            <p>Fase</p>
-        </div>
-
-        <section>
-            <p>Vamos aprender a somar?</p>
-            <h2>Quanto é 2 + 2?</h2>
-            <p>Se você tem 2 maças em uma mão e 2 maçãs em outra mão, quantas você possui ao todo?</p>
-
-            <fieldset>
-                <label class="option-card">
-                    <input type="radio" name="resposta" value="4">
-                    <span class="option-letter">A</span>
-                    <span class="option-value">4</span>
-                </label>
-
-                <label class="option-card selected">
-                    <input type="radio" name="resposta" value="5" checked>
-                    <span class="option-letter">B</span>
-                    <span class="option-value">5</span>
-                </label>
-
-                <label class="option-card">
-                    <input type="radio" name="resposta" value="6">
-                    <span class="option-letter">C</span>
-                    <span class="option-value">6</span>
-                </label>
-
-                <label class="option-card">
-                    <input type="radio" name="resposta" value="7">
-                    <span class="option-letter">D</span>
-                    <span class="option-value">7</span>
-                </label>
-            </fieldset>
-
-            <button onClick="">Confirmar Resposta</button>
-        </section>
-
-        <footer class="pyahu-footer py-5 px-4">
-            <div class="container">
-                <h2 class="footer-title mb-4">Pyahu</h2>
-
-                <div class="row align-items-center gy-4 mb-4">
-                    <div class="col-6 col-md-6">
-                        <p class="footer-slogan mb-3">Aprender é descobrir um mundo novo!</p>
-                        <img src="caminho-da-sua-imagem.png" alt="Logo Pyahu" class="img-fluid footer-logo">
-                    </div>
-
-                    <div class="col-6 col-md-6">
-                        <ul class="list-unstyled footer-links mb-0">
-
-                            <li class="nav-item">
-                                <a class="nav-link active" href="/index.html">Início</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link" href="/materias.html">Matérias</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link" href="/sobre.html">Sobre</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link" href="/perfil.html">Perfil</a>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-
-                <p class="mx-auto w-90 text-center pt-4 mt-4 mb-0">
-                    © 2026, Pyahu - Educação, acolhimento e novas descobertas
-                </p>
             </div>
-        </footer>
-    </main>
 
             <p class="mx-auto w-90 text-center pt-4 mt-4 mb-0">
-        <div>
-            <p>RESPOSTA CORRETA</p>
-            <h3>Muito bem!</h3>
-
-            <div>
-                <h3>2 + 3 = 5</h3>
-            </div>
-
-            <p>Se você tiver 2 maças em uma mão e outras 2 em outra, você terá 4 maçãs no total. Você acabou de fazer
-                uma adição!</p>
-
-            <div>
-                <p>+10 pontos</p>
-            </div>
-
-            <button onClick="">Concluir</button>
+                © 2026, Pyahu - Educação, acolhimento e novas descobertas
+            </p>
         </div>
-    </dialog>
+    </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-
+    <script src="/scripts/script.js"></script>
 </body>
 
 </html>
