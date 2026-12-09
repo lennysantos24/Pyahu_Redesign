@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fases — Pyahu</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="/style/styleGeral.css">
+    <link rel="stylesheet" href="/style/styleEspecificos.css">
+
+    <link rel="icon" type="image/png" href="/assets/favicon.png">
+</head>
+
+<body class="d-flex flex-column min-vh-100 pyahu-bg" id="fases">
+    <header class="container-fluid px-4">
+        <nav class="navbar navbar-expand-md container">
+
+            <a class="navbar-brand" href="/index.html">
+                <img src="/assets/logo.png" alt="Logo Pyahu" width="130" class="img-fluid">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto text-center gap-md-3">
+                    <li class="nav-item">
+                        <a class="nav-link" href="/index.html">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="/materias.html">Matérias</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/sobre.html">Sobre</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/perfil.html">Perfil</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="flex-grow-1 container py-3 px-4">
+        <div class="mx-auto text-start" style="max-width: 720px;">
+
+            <div class="text-center mb-5">
+                <h1 class="pyahu-title  display-5 mb-1">Matemática</h1>
+                <p class="lead pyahu-subtitle mb-5">Fases</p>
+
+                <div class="card border-0 shadow-sm p-3 rounded-4" style="background-color: var(--cards);">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <label class="h5 pyahu-text mb-2">
+                            Progresso na trilha:
+                        </label>
+                        <span class="h5 pyahu-card-title">0%</span>
+                    </div>
+
+                    <div id="progresso-trilha" class="progress rounded-pill"
+                        style="height: 12px; background-color: var(--fundo);" role="progressbar"
+                        aria-label="Progresso na trilha" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
+                        <div class="progress-bar rounded-pill"
+                            style="width: 0%; background-color: var(--iconesAmarelos);"></div>
+                    </div>
+                </div>
+            </div>
+
+            <section class="mb-4" aria-labelledby="nivel-1-titulo">
+                <h2 id="nivel-1-titulo" class="h3 pyahu-card-title mb-3">Nível 1 - Primeiros Passos</h2>
+
+                <div class="vstack gap-3">
+                    <a href="/materias/matematica/quiz_matematica.html" class="text-decoration-none">
+                        <div class="card border-0 shadow-sm p-3 rounded-4 d-flex flex-row align-items-center gap-3"
+                            style="background-color: var(--iconesAmarelos);">
+                            <span class=" fs-4 px-2 pyahu-text flex-shrink-0">1</span>
+                            <div>
+                                <h3 class="h5 pyahu-text mb-1">Somando Números</h3>
+                                <p class="fw-semibold pyahu-text mb-0 mt-2 h6">Começar aventura -&gt;</p>
+                            </div>
+                        </div>
+                    </a>
+
+                    <div class="card border-0 shadow-sm p-3 rounded-4 d-flex flex-row align-items-center gap-3 opacity-75"
+                        style="background-color: var(--cards);">
+                        <span class=" fs-4 px-2 pyahu-text flex-shrink-0">2</span>
+                        <div>
+                            <h3 class="h5 pyahu-text mb-1">Subtraindo Números</h3>
+                            <p class="small pyahu-text mb-0">Conclua a fase anterior</p>
+                        </div>
+                    </div>
+
+                    <div class="card border-0 shadow-sm p-3 rounded-4 d-flex flex-row align-items-center gap-3 opacity-75"
+                        style="background-color: var(--cards);">
+                        <span class=" fs-4 px-2 pyahu-text flex-shrink-0">3</span>
+                        <div>
+                            <h3 class="h5 pyahu-text mb-1">Teste:</h3>
+                            <p class="small pyahu-text mb-0">Conclua a fase anterior</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="mb-4" aria-labelledby="nivel-2-titulo">
+                <h2 id="nivel-2-titulo" class="h3 pyahu-card-title mb-3 mt-5">Nível 2 - Novos Caminhos</h2>
+
+                <div class="vstack gap-3">
+                    <div class="card border-0 shadow-sm p-3 rounded-4 d-flex flex-row align-items-center gap-3 opacity-75"
+                        style="background-color: var(--cards);">
+                        <span class=" fs-4 px-2 pyahu-text flex-shrink-0">1</span>
+                        <div>
+                            <h3 class="h5 pyahu-text mb-1">Quanto Falta?</h3>
+                            <p class="small pyahu-text mb-0">Conclua a fase anterior</p>
+                        </div>
+                    </div>
+
+                    <div class="card border-0 shadow-sm p-3 rounded-4 d-flex flex-row align-items-center gap-3 opacity-75"
+                        style="background-color: var(--cards);">
+                        <span class=" fs-4 px-2 pyahu-text flex-shrink-0">2</span>
+                        <div>
+                            <h3 class="h5 pyahu-text mb-1">Equação Simples</h3>
+                            <p class="small pyahu-text mb-0">Conclua a fase anterior</p>
+                        </div>
+                    </div>
+
+                    <div class="card border-0 shadow-sm p-3 rounded-4 d-flex flex-row align-items-center gap-3 opacity-75"
+                        style="background-color: var(--cards);">
+                        <span class=" fs-4 px-2 pyahu-text flex-shrink-0">3</span>
+                        <div>
+                            <h3 class="h5 pyahu-text mb-1">Teste:</h3>
+                            <p class="small pyahu-text mb-0">Conclua a fase anterior</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="pyahu-footer py-4 px-3">
+        <div class="container">
+            <h2 class="footer-title mb-4">Pyahu</h2>
+
+            <div class="row align-items-center gy-4 mb-4">
+                <div class="col-6 col-md-6">
+                    <p class="footer-slogan mb-3">Aprender é descobrir um mundo novo!</p>
+                </div>
+
+                <div class="col-6 col-md-6">
+                    <ul class="list-unstyled footer-links mb-0">
+                        <li class="mb-2">
+                            <a href="/index.html">Home</a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="/materias.html">Matérias</a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="/sobre.html">Sobre</a>
+                        </li>
+                        <li>
+                            <a href="/perfil.html">Perfil</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <p class="mx-auto w-90 text-center pt-4 mt-4 mb-0">
+                © 2026, Pyahu - Educação, acolhimento e novas descobertas
+            </p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

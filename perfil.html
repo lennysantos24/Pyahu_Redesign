@@ -4,81 +4,144 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Perfil</title>
+    <title>Perfil — Pyahu</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="/style/styleGeral.css">
+    <link rel="stylesheet" href="/style/styleEspecificos.css">
+
+    <link rel="icon" type="image/png" href="/assets/favicon.png">
 </head>
 
-<body>
-    <main>
-        <header>
-            <img src="/assets/logo.png"
-                alt="Logo do site. Escrito Pyahu, em fortes grossas e arredondadas. P em verde, y em amarelo, a em vermelho, h em amarelo e u em verde">
-            <nav>
-                <ul>
-                    <li>
-                        <a href="/index.html">Home</a>
+<body class="d-flex flex-column min-vh-100 pyahu-perfil-page">
+    <header class="container-fluid px-4">
+        <nav class="navbar navbar-expand-md container">
+
+            <a class="navbar-brand" href="/index.html">
+                <img src="/assets/logo.png" alt="Logo Pyahu" width="130" class="img-fluid">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto text-center gap-md-3">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="/index.html">Início</a>
                     </li>
-                    <li>
-                        <a href="/materias.html">Matérias</a>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/materias.html">Matérias</a>
                     </li>
-                    <li>
-                        <a href="/sobre.html">Sobre</a>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/sobre.html">Sobre</a>
                     </li>
-                    <li>
-                        <a href="/perfil.html">Perfil</a>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/perfil.html">Perfil</a>
                     </li>
                 </ul>
-            </nav>
-        </header>
+            </div>
+        </nav>
+    </header>
 
-        <p>Meu Cantinho</p>
-        <h1>Olá Aventureiro!</h1>
+    <main class="flex-grow-1 py-3 py-md-5 px-3 px-sm-4">
+        <div class="container pyahu-perfil-container">
 
-        <div>
-            <img src="/assets/usuario.webp" alt="Foto de perfil do usuário">
-            <p>Level</p>
-        </div>
+            <section class="mb-4" aria-labelledby="titulo-boas-vindas">
+                <p class="pyahu-eyebrow text-uppercase fw-bold small mb-1">Meu Cantinho</p>
+                <h1 id="titulo-boas-vindas" class="fw-bold display-6 mb-0 pyahu-title">Olá, aventureiro!</h1>
+            </section>
 
-        <section>
-            <h2>Suas Informações:</h2>
-            <p>Nome: </p>
-            <p>Idade: </p>
-            <p>Email: </p>
-        </section>
+            <section class="card border-0 rounded-4 shadow-sm pyahu-soft-card mb-4"
+                aria-label="Resumo do perfil e nível">
+                <div class="card-body p-4 d-flex align-items-center gap-3 gap-sm-4">
+                    <img src="/assets/usuario.webp" alt="Foto de perfil do usuário"
+                        class="pyahu-avatar rounded-circle border border-2 border-white shadow-sm flex-shrink-0">
 
-        <section>
-            <h2>Vamos voltar a aventura?</h2>
-            <p>Escolha uma matéria, cumpra fases e aumente seu nível enquanto se aventura</p>
+                    <div class="flex-grow-1 min-w-0">
+                        <h2 class="h5 fw-bold mb-0">Aventureiro</h2>
+                        <span class="badge rounded-pill badge-pyahu px-3 py-2 mt-4 fw-semibold">Nível 1</span>
 
-            <button onclick="">Explorar Matérias</button>
-        </section>
-
-        <footer>
-            <h2>Pyahu</h2>
-            <div>
-                <div>
-                    <p>Aprender é descobrir um mundo novo!</p>
-                    <img src="" alt="">
+                    </div>
                 </div>
-                <div>
-                    <ul>
-                        <li>
-                            <a href="/index.html">Home</a>
+            </section>
+
+            <section class="card border-0 rounded-4 shadow-sm bg-white mb-4" aria-labelledby="titulo-informacoes">
+                <div class="card-body p-4">
+                    <h2 id="titulo-informacoes" class="h5 fw-bold mb-3">Suas informações</h2>
+
+                    <div class="vstack gap-3">
+                        <div class="p-3 rounded-3 pyahu-soft-card">
+                            <div class="small fw-semibold pyahu-eyebrow mb-1">Nome</div>
+                            <div id="perfil-nome" class="fw-medium text-body">Milene Santos</div>
+                        </div>
+
+                        <div class="p-3 rounded-3 pyahu-soft-card">
+                            <div class="small fw-semibold pyahu-eyebrow mb-1">E-mail</div>
+                            <div id="perfil-email" class="fw-medium text-body text-break">milene.tsantos@senac</div>
+                        </div>
+
+                        <div class="p-3 rounded-3 pyahu-soft-card">
+                            <div class="small fw-semibold pyahu-eyebrow mb-1">Idade</div>
+                            <div id="perfil-idade" class="fw-medium text-body">22</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card border-0 rounded-4 shadow-sm bg-white text-center" aria-labelledby="titulo-aventura">
+                <div class="card-body p-4 p-sm-5">
+                    <h2 id="titulo-aventura" class="h5 fw-bold mb-2">Vamos começar?</h2>
+                    <p class="text-body-secondary mb-4 mx-auto" style="max-width: 46ch;">
+                        Escolha uma matéria, conclua sua primeira fase e acompanhe seu progresso por aqui.
+                    </p>
+
+                    <a href="/materias.html" class="btn btn-pyahu btn-lg rounded-pill px-4 py-2 fw-semibold shadow-sm">
+                        Explorar matérias
+                    </a>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="pyahu-footer py-4 px-3">
+        <div class="container">
+            <h2 class="footer-title mb-4">Pyahu</h2>
+
+            <div class="row align-items-center gy-4 mb-4">
+                <div class="col-6 col-md-6">
+                    <p class="footer-slogan mb-3">Aprender é descobrir um mundo novo!</p>
+                </div>
+
+                <div class="col-6 col-md-6">
+                    <ul class="list-unstyled footer-links mb-0">
+
+                        <li class="nav-item">
+                            <a class="nav-link active" href="/index.html">Início</a>
                         </li>
-                        <li>
-                            <a href="/materias.html">Matérias</a>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/materias.html">Matérias</a>
                         </li>
-                        <li>
-                            <a href="/sobre.html">Sobre</a>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/sobre.html">Sobre</a>
                         </li>
-                        <li>
-                            <a href="/perfil.html">Perfil</a>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/perfil.html">Perfil</a>
                         </li>
                     </ul>
                 </div>
             </div>
-            <p>&copy; 2026, Pyahu - Educação, acolhimento e novas descobertas</p>
-        </footer>
-    </main>
+
+            <p class="mx-auto w-90 text-center pt-4 mt-4 mb-0">
+                © 2026, Pyahu - Educação, acolhimento e novas descobertas
+            </p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 
 </html>

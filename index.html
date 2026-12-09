@@ -5,94 +5,141 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pyahu</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="/style/styleGeral.css">
+    <link rel="stylesheet" href="/style/styleEspecificos.css">
+
+    <link rel="icon" type="image/png" href="/assets/favicon.png">
 </head>
 
-<body>
-    <main>
-        <header>
-            <img src="/assets/logo.png"
-                alt="Logo do site. Escrito Pyahu, em fortes grossas e arredondadas. P em verde, y em amarelo, a em vermelho, h em amarelo e u em verde">
-            <nav>
-                <ul>
-                    <li>
-                        <a href="/index.html">Home</a>
+<body class="d-flex flex-column min-vh-100" id="index">
+
+    <header class="container-fluid px-4">
+        <nav class="navbar navbar-expand-md container">
+
+            <a class="navbar-brand" href="/index.html">
+                <img src="/assets/logo.png" alt="Logo Pyahu" width="130" class="img-fluid">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto text-center gap-md-3">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="/index.html">Início</a>
                     </li>
-                    <li>
-                        <a href="/login.html">Login/Cadastro</a>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/login.html">Login / Cadastro</a>
                     </li>
-                    <li>
-                        <a href="/sobre.html">Sobre</a>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/sobre.html">Sobre</a>
                     </li>
                 </ul>
-            </nav>
-        </header>
+            </div>
+        </nav>
+    </header>
 
-        <section>
-            <figure>
-                <figcaption>
-                    <h1>Bem Vindo!</h1>
-                    <p>Embarque comigo nessa grande aventura!</p>
-                </figcaption>
-                <img src="" alt="">
-            </figure>
+    <main class="index container-fluid px-4 mx-auto w-100 mt-5">
 
-            <button>Cadastre-se!</button>
+        <section class="row" id="main-section">
+
+            <div class="row align-items-center">
+
+                <div class="col-12 text-center">
+
+                    <h1 class="pyahu-title">Bem-vindo!</h1>
+                    <p class="embarquecomigo mt-4 px-3">Embarque comigo nessa grande aventura!</p>
+
+                </div>
+
+            </div>
+
+            <button class="col-5 mx-auto btn btn-pyahu-primary btn-lg mb-4" onclick="window.location.href='login.html'">
+                Cadastre-se!
+            </button>
+
         </section>
 
-        <section>
-            <h2>Se Aventure Comigo...</h2>
 
-            <div>
-                <div>
-                    <img src="/assets/games-icon.png" alt="Icone de um controle de video game">
+        <section class="mb-5 mt-3 px-2">
+
+            <h2 class="text-center mb-5">
+                Se aventure comigo...
+            </h2>
+
+            <div class="row g-4 text-center">
+
+                <div class="col-4 col-sm-4 pt-4">
+
+                    <img class="img-fluid mb-2" id="icones" src="/assets/games-icon.png"
+                        alt="Ícone de um controle de videogame" width="100">
+
                     <p>Jogos</p>
+
                 </div>
 
-                <div>
-                    <img src="/assets/diversao-icon.svg"
-                        alt="Icone de jogos de tabuleiro com um cavalo de xadres, uma carta de coração e um dado">
+                <div class="col-4 col-sm-4">
+
+                    <img class="img-fluid mb-2" src="/assets/diversao-icon.svg" alt="Ícone de jogos de tabuleiro"
+                        width="100">
+
                     <p>Diversão</p>
+
                 </div>
 
-                <div>
-                    <img src="/assets/educacao-icon.png" alt="Icone com um boneco segurando e lendo um livro">
+                <div class="col-4 col-sm-4 pt-4">
+
+                    <img class="img-fluid mb-2" src="/assets/educacao-icon.png" alt="Ícone de uma pessoa lendo um livro"
+                        width="100">
+
                     <p>Educação</p>
+
                 </div>
+
             </div>
+
         </section>
 
-        <section>
-            <h2>Recomensações dos Usuários</h2>
-            <div>
-                <h3>aaaaa</h3>
-                <p>aaaaaaa</p>
-            </div>
-        </section>
+    </main>
 
-        <footer>
-            <h2>Pyahu</h2>
-            <div>
-                <div>
-                    <p>Aprender é descobrir um mundo novo!</p>
-                    <img src="" alt="">
+    <footer class="pyahu-footer py-4 px-3">
+        <div class="container">
+            <h2 class="footer-title mb-4">Pyahu</h2>
+
+            <div class="row align-items-center gy-4 mb-4">
+                <div class="col-6 col-md-6">
+                    <p class="footer-slogan mb-3">Aprender é descobrir um mundo novo!</p>
                 </div>
-                <div>
-                    <ul>
-                        <li>
-                            <a href="/index.html">Inicio</a>
+
+                <div class="col-6 col-md-6">
+                    <ul class="list-unstyled footer-links mb-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="/index.html">Início</a>
                         </li>
-                        <li>
-                            <a href="/login.html">Cadastro/Login</a>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/login.html">Login / Cadastro</a>
                         </li>
-                        <li>
-                            <a href="/sobre.html">Sobre</a>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/sobre.html">Sobre</a>
                         </li>
                     </ul>
                 </div>
             </div>
-            <p>&copy; 2026, Pyahu - Educação, acolhimento e novas descobertas</p>
-        </footer>
-    </main>
+
+            <p class="mx-auto w-90 text-center pt-4 mt-4 mb-0">
+                © 2026, Pyahu - Educação, acolhimento e novas descobertas
+            </p>
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
 </body>
 
 </html>

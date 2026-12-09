@@ -1,0 +1,136 @@
+:root {
+  --subtitulos: #302018;
+  --titulos: #074c94;
+
+  --iconesAmarelos: #fdcf6a;
+  --iconesLaranjas: #ff4617;
+  --iconesVerdes: #28804B;
+
+  --cards: #efe0ca;
+  --vermelho: #a82e1e;
+
+  --fundo: #f5f0eb;
+}
+
+
+/*Fontes*/
+
+@font-face {
+  font-family: 'titulos';
+  src: url('../fonts/Cherry_Bomb_One/CherryBombOne-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'textos';
+  src: url('../fonts/Concert_One/ConcertOne-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+h1 {
+  font-family: 'titulos', sans-serif;
+  font-weight: 400;
+}
+
+h1 {
+  font-size: 1.7em;
+}
+
+h2{
+  font-size: 1.5em;
+}
+
+h3{
+  font-size: 1em;
+}
+
+body {
+  background-color: var(--fundo);
+  font-family: 'textos', sans-serif;
+  font-size: 1em;
+  text-align: center;
+}
+
+button {
+  width: 50%;
+  padding: 0.5em;
+  border-radius: 60px;
+  background-color: var(--iconesLaranjas);
+  color: white;
+  font-family: 'titulos', sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  border: 0px;
+}
+
+#icones{
+  fill: var(--iconesLaranjas)
+}
+
+#jogo-page .option-card:focus-within {
+  outline: 3px solid var(--titulos);
+  outline-offset: 3px;
+}
+
+header{
+  color: var(--iconesLaranjas)
+}
+
+.navbar-toggler {
+  width: auto;
+  padding: 0.35rem 0.65rem;
+}
+
+.index .pyahu-title{
+  font-size: 2em;
+}
+
+/*Footer*/
+.pyahu-footer {
+  background-color: var(--subtitulos);
+  color: #FFFFFF;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  border-top: 1px solid #2A2A2A;
+}
+
+
+.footer-title {
+  font-weight: 400;
+  color: #FFFFFF;
+  font-size: 2em;
+}
+
+.footer-slogan {
+  color: #B3B3B3;
+  font-size: 1rem;
+}
+
+.footer-logo {
+  max-width: 140px;
+  height: auto;
+}
+
+.footer-links a {
+  color: #E0E0E0;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease-in-out;
+}
+
+.footer-links a:hover {
+  color: var(--iconesAmarelos);
+}
+
+.footer-copy {
+  font-size: 0.8rem;
+  color: #888888;
+  border-top: 1px solid var(--iconesLaranjas);
+}
+
+@media (max-width: 768px) {
+  .pyahu-footer .w-50 {
+    width: 90% !important;
+  }
+}
