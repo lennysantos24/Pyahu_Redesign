@@ -7,10 +7,8 @@
     <title>Quiz - Pyahu</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
-
     <link rel="stylesheet" href="/style/styleGeral.css">
     <link rel="stylesheet" href="/style/styleEspecificos.css">
-
     <link rel="icon" type="image/png" href="/assets/favicon.png">
 </head>
 
@@ -47,7 +45,7 @@
 
     <main class="container py-3 py-md-5 flex-grow-1 px-4">
         <div class="d-flex flex-column align-items-center gap-2 mb-4">
-            <h1 class="pyahu-title display-5 mb-1">Ciências</h1>
+            <h1 class="pyahu-title display-5 mb-1">Português</h1>
             <div class="d-flex flex-wrap justify-content-center gap-2">
                 <p class="lead pyahu-subtitle">Quiz •</p>
                 <p class="lead pyahu-subtitle">Fase 1</p>
@@ -55,10 +53,10 @@
         </div>
 
         <section class="card card-pyahu jogo-card mx-auto p-4 p-md-5 shadow-sm">
-            <p class="jogo-intro mb-3 h5">Partes do corpo: rosto</p>
-            <h2 class="jogo-pergunta mb-3 h2">Que parte do corpo é essa?</h2>
+            <p class="jogo-intro mb-3 h5">Letrinhas</p>
+            <h2 class="jogo-pergunta mb-3 h2">Qual é a próxima letra?</h2>
             <p class="jogo-enunciado mb-5">
-                Qual a parte do corpo que usamos para falar?
+                A - B - C - D - E - __
             </p>
 
             <fieldset class="jogo-opcoes row g-3 text-start mb-4">
@@ -66,40 +64,39 @@
 
                 <div class="col-12 col-sm-6">
                     <label class="option-card d-flex align-items-center gap-3 p-3 w-100 h-100">
-                        <input type="radio" name="resposta" value="boca" class="d-none">
-                        <span class="option-letter">A</span>
-                        <span class="option-value">Boca</span>
-                    </label>
-                </div>
-
-                <div class="col-12 col-sm-6">
-                    <label class="option-card selected d-flex align-items-center gap-3 p-3 w-100 h-100">
-                        <input type="radio" name="resposta" value="nariz" class="d-none" checked>
-                        <span class="option-letter">B</span>
-                        <span class="option-value">Nariz</span>
+                        <input type="radio" name="resposta" value="Z" class="visually-hidden">
+                        <span class="option-letter">1</span>
+                        <span class="option-value">Z</span>
                     </label>
                 </div>
 
                 <div class="col-12 col-sm-6">
                     <label class="option-card d-flex align-items-center gap-3 p-3 w-100 h-100">
-                        <input type="radio" name="resposta" value="orelhas" class="d-none">
-                        <span class="option-letter">C</span>
-                        <span class="option-value">Orelhas</span>
+                        <input type="radio" name="resposta" value="M" class="visually-hidden">
+                        <span class="option-letter">2</span>
+                        <span class="option-value">M</span>
                     </label>
                 </div>
 
                 <div class="col-12 col-sm-6">
                     <label class="option-card d-flex align-items-center gap-3 p-3 w-100 h-100">
-                        <input type="radio" name="resposta" value="dentes" class="d-none">
-                        <span class="option-letter">D</span>
-                        <span class="option-value">Dentes</span>
+                        <input type="radio" name="resposta" value="F" class="visually-hidden">
+                        <span class="option-letter">3</span>
+                        <span class="option-value">F</span>
+                    </label>
+                </div>
+
+                <div class="col-12 col-sm-6">
+                    <label class="option-card d-flex align-items-center gap-3 p-3 w-100 h-100">
+                        <input type="radio" name="resposta" value="A" class="visually-hidden">
+                        <span class="option-letter">4</span>
+                        <span class="option-value">A</span>
                     </label>
                 </div>
             </fieldset>
 
-            <div>
-                <button type="button" class="col-5 mx-auto btn btn-pyahu-primary btn-lg mb-4 mt-3"
-                    onclick="verificarRespostaCiencias()">
+            <div class="text-center mt-3 mb-2">
+                <button type="button" class="btn btn-pyahu-primary btn-lg px-5" onclick="verificarRespostaPortugues()">
                     Confirmar
                 </button>
             </div>
@@ -113,19 +110,18 @@
             <h3 class="dialog-titulo mb-3">Muito bem!</h3>
 
             <div class="dialog-equacao dialog-equacao-correta mx-auto mb-3">
-                <span>Boca</span>
+                <span>A próxima letra é F</span>
             </div>
 
             <p class="dialog-explicacao mb-4">
-                Nós usamos a boca para comer e falar
+                O Alfabeto é: A - B - C - D - E - F - G - H - I - J - K - L - M - N - O - P - Q - R - S - T - U - V - W - X - Y - Z
             </p>
 
             <div class="dialog-pontos mb-4">
                 <span>+10 pontos</span>
             </div>
 
-            <button type="button" class="btn-dialog btn-dialog-correta"
-                onclick="window.location.href='fases_matematica.html'">
+            <button type="button" class="btn-dialog btn-dialog-correta" onclick="window.location.href='fases_portugues.html'">
                 Concluir
             </button>
         </div>
@@ -137,9 +133,8 @@
             <span class="dialog-tag dialog-tag-incorreta d-inline-block mb-4">RESPOSTA INCORRETA</span>
             <h3 class="dialog-titulo mb-3">Quase lá!</h3>
 
-
             <p class="dialog-explicacao mb-4">
-                Usamos essa parte do corpo para falar e comer
+                O Alfabeto é: A - B - C - D - E - F - G - H - I - J - K - L - M - N - O - P - Q - R - S - T - U - V - W - X - Y - Z
             </p>
 
             <button type="button" class="btn-dialog btn-dialog-incorreta" onclick="fecharModal('modalIncorreta')">
@@ -160,7 +155,7 @@
                 <div class="col-6 col-md-6">
                     <ul class="list-unstyled footer-links mb-0">
                         <li class="nav-item">
-                            <a class="nav-link active" href="/index.html">Início</a>
+                            <a class="nav-link" href="/index.html">Início</a>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link" href="/materias.html">Matérias</a>

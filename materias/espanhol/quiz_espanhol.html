@@ -7,8 +7,10 @@
     <title>Quiz - Pyahu</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
     <link rel="stylesheet" href="/style/styleGeral.css">
     <link rel="stylesheet" href="/style/styleEspecificos.css">
+
     <link rel="icon" type="image/png" href="/assets/favicon.png">
 </head>
 
@@ -45,7 +47,7 @@
 
     <main class="container py-3 py-md-5 flex-grow-1 px-4">
         <div class="d-flex flex-column align-items-center gap-2 mb-4">
-            <h1 class="pyahu-title display-5 mb-1">Português</h1>
+            <h1 class="pyahu-title display-5 mb-1">Español</h1>
             <div class="d-flex flex-wrap justify-content-center gap-2">
                 <p class="lead pyahu-subtitle">Quiz •</p>
                 <p class="lead pyahu-subtitle">Fase 1</p>
@@ -53,10 +55,10 @@
         </div>
 
         <section class="card card-pyahu jogo-card mx-auto p-4 p-md-5 shadow-sm">
-            <p class="jogo-intro mb-3 h5">Letrinhas</p>
-            <h2 class="jogo-pergunta mb-3 h2">Qual é a próxima letra?</h2>
+            <p class="jogo-intro mb-3 h5"></p>
+            <h2 class="jogo-pergunta mb-3 h2">Felicitaciones!</h2>
             <p class="jogo-enunciado mb-5">
-                A - B - C - D - E - __
+                ¡Hola! ¿Cómo estás?
             </p>
 
             <fieldset class="jogo-opcoes row g-3 text-start mb-4">
@@ -64,39 +66,40 @@
 
                 <div class="col-12 col-sm-6">
                     <label class="option-card d-flex align-items-center gap-3 p-3 w-100 h-100">
-                        <input type="radio" name="resposta" value="Z" class="d-none">
-                        <span class="option-letter">1</span>
-                        <span class="option-value">Z</span>
+                        <input type="radio" name="resposta" value="boca" class="visually-hidden">
+                        <span class="option-letter">A</span>
+                        <span class="option-value">¡Hola! Estoy bien, gracias.</span>
+                    </label>
+                </div>
+
+                <div class="col-12 col-sm-6">
+                    <label class="option-card selected d-flex align-items-center gap-3 p-3 w-100 h-100">
+                        <input type="radio" name="resposta" value="nariz" class="visually-hidden" checked>
+                        <span class="option-letter">B</span>
+                        <span class="option-value">Oi, estou bem!</span>
                     </label>
                 </div>
 
                 <div class="col-12 col-sm-6">
                     <label class="option-card d-flex align-items-center gap-3 p-3 w-100 h-100">
-                        <input type="radio" name="resposta" value="M" class="d-none">
-                        <span class="option-letter">2</span>
-                        <span class="option-value">M</span>
+                        <input type="radio" name="resposta" value="orelhas" class="visually-hidden">
+                        <span class="option-letter">C</span>
+                        <span class="option-value">Ayer</span>
                     </label>
                 </div>
 
                 <div class="col-12 col-sm-6">
                     <label class="option-card d-flex align-items-center gap-3 p-3 w-100 h-100">
-                        <input type="radio" name="resposta" value="F" class="d-none">
-                        <span class="option-letter">3</span>
-                        <span class="option-value">F</span>
-                    </label>
-                </div>
-
-                <div class="col-12 col-sm-6">
-                    <label class="option-card d-flex align-items-center gap-3 p-3 w-100 h-100">
-                        <input type="radio" name="resposta" value="A" class="d-none">
-                        <span class="option-letter">4</span>
-                        <span class="option-value">A</span>
+                        <input type="radio" name="resposta" value="dentes" class="visually-hidden">
+                        <span class="option-letter">D</span>
+                        <span class="option-value">Morango</span>
                     </label>
                 </div>
             </fieldset>
 
-            <div class="text-center mt-3 mb-2">
-                <button type="button" class="btn btn-pyahu-primary btn-lg px-5" onclick="verificarRespostaPortugues()">
+            <div>
+                <button type="button" class="col-5 mx-auto btn btn-pyahu-primary btn-lg mb-4 mt-3"
+                    onclick="verificarRespostaCiencias()">
                     Confirmar
                 </button>
             </div>
@@ -106,22 +109,23 @@
     <!-- RESPOSTA CORRETA -->
     <dialog id="modalCorreta" class="pyahu-dialog pyahu-dialog-correta p-0 border-0">
         <div class="pyahu-dialog-content p-4 p-sm-5 text-center">
-            <span class="dialog-tag dialog-tag-correta d-inline-block mb-4">RESPOSTA CORRETA</span>
-            <h3 class="dialog-titulo mb-3">Muito bem!</h3>
+            <span class="dialog-tag dialog-tag-correta d-inline-block mb-4">RESPUESTA CORRECTA</span>
+            <h3 class="dialog-titulo mb-3">¡Muy Bien!</h3>
 
             <div class="dialog-equacao dialog-equacao-correta mx-auto mb-3">
-                <span>A próxima letra é F</span>
+                <span>¡Hola! Estoy bien, gracias.</span>
             </div>
 
-            <p class="dialog-explicacao mb-4">
-                O Alfabeto é: A - B - C - D - E - F - G - H - I - J - K - L - M - N - O - P - Q - R - S - T - U - V - W - X - Y - Z
+            <p class="dialog-explicacao mb-4 mt-4">
+                Traducción: Oi! Estou bem, obrigado.
             </p>
 
             <div class="dialog-pontos mb-4">
-                <span>+10 pontos</span>
+                <span>+10 puntos</span>
             </div>
 
-            <button type="button" class="btn-dialog btn-dialog-correta" onclick="window.location.href='fases_portugues.html'">
+            <button type="button" class="btn-dialog btn-dialog-correta"
+                onclick="window.location.href='/materias/espanhol/fases_espanhol.html'">
                 Concluir
             </button>
         </div>
@@ -130,15 +134,16 @@
     <!-- RESPOSTA INCORRETA -->
     <dialog id="modalIncorreta" class="pyahu-dialog pyahu-dialog-incorreta p-0 border-0">
         <div class="pyahu-dialog-content p-4 p-sm-5 text-center">
-            <span class="dialog-tag dialog-tag-incorreta d-inline-block mb-4">RESPOSTA INCORRETA</span>
-            <h3 class="dialog-titulo mb-3">Quase lá!</h3>
+            <span class="dialog-tag dialog-tag-incorreta d-inline-block mb-4">RESPUESTA INCORRECTA</span>
+            <h3 class="dialog-titulo mb-3">¡Por poco!</h3>
 
-            <p class="dialog-explicacao mb-4">
-                O Alfabeto é: A - B - C - D - E - F - G - H - I - J - K - L - M - N - O - P - Q - R - S - T - U - V - W - X - Y - Z
+
+            <p class="dialog-explicacao mb-4 mt-4">
+                Cuando saludas a alguien en español, puedes decir "¡Hola! Estoy bien, gracias." para responder a la pregunta "¿Cómo estás?".
             </p>
 
             <button type="button" class="btn-dialog btn-dialog-incorreta" onclick="fecharModal('modalIncorreta')">
-                Tentar novamente
+                Intentar otra vez
             </button>
         </div>
     </dialog>
@@ -155,7 +160,7 @@
                 <div class="col-6 col-md-6">
                     <ul class="list-unstyled footer-links mb-0">
                         <li class="nav-item">
-                            <a class="nav-link" href="/index.html">Início</a>
+                            <a class="nav-link active" href="/index.html">Início</a>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link" href="/materias.html">Matérias</a>

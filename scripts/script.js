@@ -1,94 +1,58 @@
-//Quiz - Matemática
-
-const RESPOSTA_CORRETA = "4";
-
-document.querySelectorAll('.option-card input[type="radio"]').forEach((radio) => {
-    radio.addEventListener('change', () => {
-        document.querySelectorAll('.option-card').forEach((card) => {
-            card.classList.remove('selected');
-        });
-        radio.closest('.option-card').classList.add('selected');
-    });
-});
-
-function verificarResposta() {
-    const selecionada = document.querySelector('input[name="resposta"]:checked');
-    if (!selecionada) return;
-
-    const modalCorreta = document.getElementById('modalCorreta');
-    const modalIncorreta = document.getElementById('modalIncorreta');
-
-    if (selecionada.value === RESPOSTA_CORRETA) {
-        modalCorreta.showModal();
-    } else {
-        modalIncorreta.showModal();
-    }
-}
-
-function fecharModal(id) {
-    const dialog = document.getElementById(id);
-    if (dialog) dialog.close();
-}
-
-// Quiz - Português
-const RESPOSTA_CORRETA_PORTUGUES = "F";
+const RESPOSTAS_CORRETAS = {
+    matematica: "4",
+    portugues: "F",
+    ciencias: "boca"
+};
 
 document.querySelectorAll('.option-card input[type="radio"]').forEach((radio) => {
     radio.addEventListener('change', () => {
         document.querySelectorAll('.option-card').forEach((card) => {
             card.classList.remove('selected');
         });
+
         radio.closest('.option-card')?.classList.add('selected');
     });
 });
+
+function verificarResposta(materia = 'matematica') {
+    const selecionada = document.querySelector('input[name="resposta"]:checked');
+    if (!selecionada) return;
+
+    const respostaCorreta = RESPOSTAS_CORRETAS[materia];
+    if (!respostaCorreta) {
+        throw new Error(`Matéria de quiz desconhecida: ${materia}`);
+    }
+
+    const idModal = selecionada.value === respostaCorreta ? 'modalCorreta' : 'modalIncorreta';
+    const dialog = document.getElementById(idModal);
+    if (!dialog) {
+        throw new Error(`Modal não encontrado: ${idModal}`);
+    }
+
+    dialog.showModal();
+}
 
 function verificarRespostaPortugues() {
-    const selecionada = document.querySelector('input[name="resposta"]:checked');
-    if (!selecionada) return;
-
-    const modalCorreta = document.getElementById('modalCorreta');
-    const modalIncorreta = document.getElementById('modalIncorreta');
-
-    if (selecionada.value === RESPOSTA_CORRETA_PORTUGUES) {
-        modalCorreta?.showModal();
-    } else {
-        modalIncorreta?.showModal();
-    }
+    verificarResposta('portugues');
 }
-
-function fecharModal(id) {
-    const dialog = document.getElementById(id);
-    if (dialog) dialog.close();
-}
-
-// Quiz - Ciencias
-
-const RESPOSTA_CORRETA_CIENCIAS = "boca";
-
-document.querySelectorAll('.option-card input[type="radio"]').forEach((radio) => {
-    radio.addEventListener('change', () => {
-        document.querySelectorAll('.option-card').forEach((card) => {
-            card.classList.remove('selected');
-        });
-        radio.closest('.option-card')?.classList.add('selected');
-    });
-});
 
 function verificarRespostaCiencias() {
-    const selecionada = document.querySelector('input[name="resposta"]:checked');
-    if (!selecionada) return;
-
-    const modalCorreta = document.getElementById('modalCorreta');
-    const modalIncorreta = document.getElementById('modalIncorreta');
-
-    if (selecionada.value === RESPOSTA_CORRETA_CIENCIAS) {
-        modalCorreta?.showModal();
-    } else {
-        modalIncorreta?.showModal();
-    }
+    verificarResposta('ciencias');
 }
 
 function fecharModal(id) {
     const dialog = document.getElementById(id);
-    if (dialog) dialog.close();
+    if (!dialog) {
+        throw new Error(`Modal não encontrado: ${id}`);
+    }
+
+    dialog.close();
 }
+
+[['form-login', '/materias.html'], ['form-cadastro', '/materias.html']].forEach(([id, destino]) => {
+    const form = document.getElementById(id);
+    form?.addEventListener('submit', (event) => {
+        event.preventDefault();
+        window.location.href = destino;
+    });
+});

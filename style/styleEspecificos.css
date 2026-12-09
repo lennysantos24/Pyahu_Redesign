@@ -1,21 +1,10 @@
-:root {
-    --subtitulos: #302018;
-    --titulos: #074c94;
-
-    --iconesAmarelos: #fdcf6a;
-    --iconesLaranjas: #A75C49;
-    --iconesVerdes: #1F6138;
-
-    --cards: #f4ece0;
-    --vermelho: #a82e1e;
-
-    --fundo: #fcf8f2;
+#index h1,
+#index h2 {
+    color: var(--iconesVerdes);
 }
 
-
-#index h1,
-h2 {
-    color: var(--iconesVerdes)
+#index .pyahu-footer .footer-title {
+    color: #FFFFFF;
 }
 
 #index main p {

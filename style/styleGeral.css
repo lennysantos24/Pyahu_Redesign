@@ -3,13 +3,13 @@
   --titulos: #074c94;
 
   --iconesAmarelos: #fdcf6a;
-  --iconesLaranjas: #A75C49;
+  --iconesLaranjas: #ff4617;
   --iconesVerdes: #28804B;
 
-  --cards: #f4ece0;
+  --cards: #efe0ca;
   --vermelho: #a82e1e;
 
-  --fundo: #fcf8f2;
+  --fundo: #f5f0eb;
 }
 
 
@@ -67,6 +67,11 @@ button {
 
 #icones{
   fill: var(--iconesLaranjas)
+}
+
+#jogo-page .option-card:focus-within {
+  outline: 3px solid var(--titulos);
+  outline-offset: 3px;
 }
 
 header{
