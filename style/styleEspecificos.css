@@ -264,7 +264,7 @@
 }
 
 .dialog-tag-correta {
-    background-color: rgba(40, 128, 75, 0.14);
+    background-color: rgb(255, 255, 255);
     color: var(--iconesVerdes);
 }
 
