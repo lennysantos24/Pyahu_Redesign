@@ -53,6 +53,10 @@ body {
   text-align: center;
 }
 
+footer {
+  font-family: 'textos', sans-serif;
+}
+
 button {
   width: 50%;
   padding: 0.5em;
@@ -91,7 +95,6 @@ header {
 .pyahu-footer {
   background-color: var(--subtitulos);
   color: #FFFFFF;
-  font-family: 'Inter', system-ui, -apple-system, sans-serif;
   border-top: 1px solid #2A2A2A;
 }
 
@@ -100,6 +103,7 @@ header {
   font-weight: 400;
   color: #FFFFFF;
   font-size: 2em;
+  font-family: 'textos', sans-serif;
 }
 
 .footer-slogan {
