@@ -49,7 +49,7 @@ function fecharModal(id) {
     dialog.close();
 }
 
-[['form-login', '/materias.html'], ['form-cadastro', '/materias.html']].forEach(([id, destino]) => {
+[['form-login', 'materias.html'], ['form-cadastro', 'materias.html']].forEach(([id, destino]) => {
     const form = document.getElementById(id);
     form?.addEventListener('submit', (event) => {
         event.preventDefault();
