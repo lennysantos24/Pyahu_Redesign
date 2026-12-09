@@ -6,7 +6,7 @@
   --iconesLaranjas: #a82b0b;
   --iconesVerdes: #1a5f36;
 
-  --cards: #fcefde;
+  --cards: #fffbf6;
   --vermelho: #a82e1e;
 
   --fundo: #f5efe7;
@@ -38,11 +38,11 @@ h1 {
   font-size: 1.7em;
 }
 
-h2{
+h2 {
   font-size: 1.5em;
 }
 
-h3{
+h3 {
   font-size: 1em;
 }
 
@@ -65,7 +65,7 @@ button {
   border: 0px;
 }
 
-#icones{
+#icones {
   fill: var(--iconesLaranjas)
 }
 
@@ -74,7 +74,7 @@ button {
   outline-offset: 3px;
 }
 
-header{
+header {
   color: var(--iconesLaranjas)
 }
 
@@ -83,7 +83,7 @@ header{
   padding: 0.35rem 0.65rem;
 }
 
-.index .pyahu-title{
+.index .pyahu-title {
   font-size: 2em;
 }
 

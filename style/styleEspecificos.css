@@ -18,7 +18,7 @@
 }
 
 .card-pyahu {
-    background-color: #FFFFFF;
+    background-color: var(--cards);
     border-radius: 20px;
 }
 
@@ -62,9 +62,39 @@
     color: var(--titulos);
 }
 
-.embarquecomigo{
-    font-size: 1.4em;
+
+.card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 }
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0.5rem 1.25rem rgba(105, 5, 5, 0.158) !important;
+}
+
+
+.card h3 {
+    color: #ad2e0f;
+}
+
+#index .card .card-text,
+.card .card-text {
+    color: var(--subtitulos, #3d3835);
+    line-height: 1.45;
+}
+
+@media (min-width: 768px) {
+    .card img {
+        width: 92px;
+        height: 92px;
+        padding: 6px;
+    }
+}
+
+.section-jogos .card {
+    background-color: var(--fundo);
+}
+
 
 /*Tela matérias*/
 
@@ -102,6 +132,12 @@
     object-fit: contain;
 }
 
+#tipos-jogos .jogo-img-wrapper img {
+    width: 100% !important;
+    height: 100% !important;
+    padding: 4px;
+    object-fit: contain;
+}
 
 /*Perfil*/
 .pyahu-perfil-container {
