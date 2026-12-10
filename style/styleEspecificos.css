@@ -8,20 +8,14 @@
 }
 
 #index main p {
-    color: var(--iconesLaranjas)
+    color: var(--iconesLaranjas);
 }
 
-.hero-section {
-    background-color: #fcebd9;
-    border-bottom-right-radius: 100% 90px; /* Cria a curva subindo para a direita */
-    padding-bottom: 20px;
-  }
-  
-  .cta-wrapper {
-    /* Puxa o botão ligeiramente para baixo para cruzar a linha da curva */
-    transform: translateY(35px); 
-    text-align: center;
-  }
+#index, #login, #sobre, #materias, #tipos-jogos, #fases, #jogo-page{
+    background-image: url(../assets/fundo.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
 
 /*Pagina de Login*/
 
