@@ -11,7 +11,7 @@
     color: var(--iconesLaranjas);
 }
 
-#index, #login, #sobre, #materias, #tipos-jogos, #fases, #jogo-page{
+#index, #login, #sobre, #materias, #tipos-jogos, #fases, #jogo-page, .pyahu-perfil-page{
     background-image: url(../assets/fundo.png);
     background-repeat: no-repeat;
     background-size: cover;
